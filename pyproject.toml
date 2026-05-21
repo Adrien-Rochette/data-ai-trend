@@ -1,0 +1,19 @@
+[project]
+name = "trend-news-ai"
+version = "0.1.0"
+description = "Pipeline data, API FastAPI et dashboard Streamlit pour suivre les news IA des grandes entreprises."
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn[standard]>=0.30",
+    "streamlit>=1.37",
+    "pandas>=2.2",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
